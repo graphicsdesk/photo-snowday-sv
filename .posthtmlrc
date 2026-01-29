@@ -1,0 +1,149 @@
+{
+  "plugins": {
+    "posthtml-include": {
+      "root": "./src"
+    },
+    "posthtml-expressions": {
+      "root": "./src/partials",
+      "locals": {
+        "top": [],
+        "body": [
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "/images/TianqiWang_Snow_1_26_DPE_1.jpeg",
+              "caption": "Broadway and 113th Street covered in snow.",
+              "credit": "Tianqi Wang."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "/images/esmeralda_paredes_snow_photo_essay_1_25_4.jpeg",
+              "caption": "Students holding up a “Keep fight to exit” sign.",
+              "credit": "Esmeralda Paredes."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "/images/Lynn_Fu_SnowDay_1_25_26_CDS-06.jpg",
+              "caption": "The view from inside the recently opened New Absolute Bagels.",
+              "credit": "Lynn Fu."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "/images/SalemMaru_SnowDay_SSP_3.jpg",
+              "caption": "Cathedral Parkway covered in snow.",
+              "credit": "Salem Maru."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "/images/Lynn_Fu_SnowDay_1_25_26_CDS-19.jpeg",
+              "caption": "Sledding and skiing in Central Park.",
+              "credit": "Lynn Fu."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "/images/esmeralda_paredes_snow_photo_essay_1_25_2.jpeg",
+              "caption": "Students on campus found innovative ways to sled, with some utilizing their dorm mattresses.",
+              "credit": "Esmeralda Paredes."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "/images/Lynn_Fu_SnowDay_1_25_26_CDS-01.jpeg",
+              "caption": "While restaurants around campus had abridged hours during the storm, Hooda Halal remained open.",
+              "credit": "Lynn Fu."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "/images/SalemMaru_SnowDay_SSP_2.jpg",
+              "caption": "The Peace Fountain by the Cathedral of St. John the Divine, in the snow.",
+              "credit": "Salem Maru."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "/images/AudreaChen_WinterCampusStock_PE_1_26_2026_2.jpg",
+              "caption": "Campus, in the snow.",
+              "credit": "Audrea Chen."
+            }
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "100%",
+              "asset": "/images/esmeralda_paredes_snow_photo_essay_1_25_3.jpeg",
+              "caption": "Campus near sundown as snow plows drive down College Walk.",
+              "credit": "Esmeralda Paredes."
+            }
+          },
+          {
+            "type": "text",
+            "value": "<i>Photo Editor Audrea Chen can be contacted at </i><a href=\"mailto:audrea.chen@columbiaspectator.com\"><i>audrea.chen@columbiaspectator.com. </i></a>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Deputy Photo Editor Tianqi Wang can be contacted at</i><a href=\"http:// tianqi.wang@columbiaspectator.com\"><i> </i></a><a href=\"mailto:tianqi.wang@columbiaspectator.com\"><i>tianqi.wang@columbiaspectator.com</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Deputy Photo Editor Esmeralda Paredes can be contacted at </i><a href=\"mailto:esmeralda.paredes@columbiaspectator.com\"><i>esmeralda.paredes@columbiaspectator.com</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Deputy Photo Editor Salem Maru can be contacted at </i><a href=\"mailto:salem.maru@columbiaspectator.com\"><i>salem.maru@columbiaspectator.com</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Staff Photographer Jackson Dilks can be contacted at </i><a href=\"mailto:jackson.dilks@columbiaspectator.com\"><i>jackson.dilks@columbiaspectator.com</i></a><i>.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Staff Photographer Lynn Fu can be contacted at</i><a href=\"mailto:lynn.fu@columbiaspectator.com\"><i> lynn.fu@columbiaspectator.com</i></a><i>.</i><a href=\"mailto:eliza.lamster@columbiaspectator.com\"><i> </i></a>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Graphics Associate Sita Vemuri can be contacted at </i><a href=\"mailto:sita.vemuri@columbiaspectator.com\"><i>sita.vemuri@columbiaspectator.com</i></a><i>."
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter</i></b></a><b><i> and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>. </i></b>"
+          }
+        ],
+        "headline": "In Focus: Snow day in Morningside",
+        "dek": "With classes moved online Monday, Columbia students enjoyed the first snow day of the year.",
+        "date": "January 28th, 2026",
+        "byline": "By Audrea Chen, Esmeralda Paredes, Tianqi Wang, Salem Maru, Lynn Fu, Jackson Dilks",
+        "byline2": "Layout by <a href=\"https://www.columbiaspectator.com/contributors/sita-vemuri/\">Sita Vemuri</a>",
+        "cover_asset": "/images/JacksonDilks_decembersnow_CDS-25.jpg",
+        "cover_caption": "Alma Mater dusted in snow. Jackson Dilks / Staff Photographer.",
+        "USE_NEWS_NAV": true,
+        "USE_EYE_NAV": false,
+        "USE_COVER_HED": true,
+        "IS_EMBED": false,
+        "DOC_URL": "https://docs.google.com/document/d/1XXSwRUxnmOOmDK4TdZ12r9tsuEJM9CM6_PvLQ9ANmq0/edit?tab=t.0"
+      }
+    }
+  }
+}
